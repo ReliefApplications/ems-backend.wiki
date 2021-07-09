@@ -39,4 +39,12 @@
   </ul>
 </details>
 </li>
+<li>
+<details>
+  <summary>[[Common issues]]</summary>
+  <ul>
+   <li>[[Azure]]</li>
+  </ul>
+</details>
+</li>
 </ul>
