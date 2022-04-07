@@ -22,6 +22,15 @@
 </details>
 </li>
  <li>
+<li>
+<details>
+  <summary>[[Features]]</summary>
+  <ul>
+   <li>[[Email]]</li>
+  </ul>
+</details>
+</li>
+ <li>
 <details>
   <summary>[[Guidelines]]</summary>
   <ul>
