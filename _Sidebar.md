@@ -21,7 +21,6 @@
   </ul>
 </details>
 </li>
- <li>
 <li>
 <details>
   <summary>[[Features]]</summary>
